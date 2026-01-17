@@ -1,0 +1,5 @@
+{
+  "name": "PetShop Admin Pro",
+  "description": "Administrative panel for Pet Shop management including dashboard, product inventory, order processing, and system settings.",
+  "requestFramePermissions": []
+}
